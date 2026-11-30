@@ -1,0 +1,52 @@
+YOUSEF AWAAD GAD
+Data Analyst
+Kafr Saad Beheri, Qalyubia, Egypt | (+20) 1034947170 | y.awaad122@gmail.com | LinkedIn | Portfolio
+PROFESSIONAL SUMMARY
+Results-driven Data Analyst with hands-on experience transforming raw business data into accurate, decision-ready insights
+using SQL, Python, Power BI, and Excel. Proven track record executing end-to-end analytics workflows—from thorough data
+cleaning and dimensional modeling to KPI development and interactive dashboarding across e-commerce, global sales, supply
+chain, and customer churn—prioritizing data integrity and clear business logic.
+TECHNICAL SKILLS
+ Data Analysis & Visualization: Power BI (DAX, Power Query, Data Modeling), Microsoft Excel (Pivot Tables, XLOOKUP,
+Dynamic Arrays, Dashboards), Exploratory Data Analysis (EDA), Statistical Imputation
+ Databases & Data Modeling: SQL Server (T-SQL, Stored Procedures, Views), Oracle SQL, MySQL, Star Schema Modeling,
+Foundational ETL & Layered Schema Design (Bronze/Silver/Gold), ERD Design
+ Programming & Predictive Modeling: Python (Pandas, NumPy, Scikit-Learn, Streamlit), C++, Java
+ Analytical Strengths: Business Logic Translation, Root-Cause & Churn Analysis, KPI Definition, Analytical Problem-Solving
+KEY PROJECTS
+Global Sales & Profit Performance Dashboard (AdventureWorks) — DEPI Capstone | Tools: Power BI, DAX, Power Query
+ Designed a multi-page interactive Power BI report analyzing $24.91M in revenue and $10.46M in profit across 25K orders
+and 17K active customers.
+ Built a Star Schema model connecting Fact Sales and Fact Returns to Customer, Product, Territory, and Calendar dimensions,
+authoring custom DAX measures for month-over-month growth and return rates.
+ Delivered drill-down views across North America, Europe, and the Pacific alongside subcategory cost-to-profit matrices.
+E-Commerce Sales & Profit Analytics Suite | Tools: Power BI, Microsoft Excel (Pivot Tables, Slicers)
+ Built dual interactive Excel dashboards tracking $23.16M in sales and $2.61M in profit across 46.5K customers, pinpointing
+shipping bottlenecks (62K late deliveries) and top-margin product categories.
+ Developed a complementary Power BI report diagnosing a 32.84% order cancellation rate ($21.38M lost revenue) across
+payment methods, shipping tiers, and product SKUs.
+Telco Customer Churn Prediction Pipeline — NTI Machine Learning Track | Tools: Python (Pandas, Scikit-Learn), Streamlit
+ Executed end-to-end data preprocessing, feature engineering, and class-imbalance handling on telecom customer data to
+identify churn drivers.
+ Trained and tuned Gradient Boosting, HistGradientBoosting, and Logistic Regression models, deploying the top-performing
+pipeline into an interactive Streamlit web application for real-time retention scoring.
+Star Schema & Layered ETL Reporting Project — NTI Training | Tools: SQL Server (SSMS), T-SQL, Python
+ Designed a Star Schema data model organizing corporate project data into Fact and Dimension tables to support clean
+analytical reporting.
+ Implemented a foundational three-layer ETL workflow (Bronze, Silver, Gold) using user-defined T-SQL stored procedures to
+handle raw ingestion, data standardization, Median/Mode imputation, and reporting-ready table population.
+ Wrote analytical SQL queries to evaluate regional salary distributions and project resource allocation.
+EDUCATION
+Bachelor of Science in Computer Science and Artificial Intelligence
+Faculty of Computers and Artificial Intelligence, Benha University
+Relevant Coursework: Database Design, Oracle SQL, Operations Research, Statistics, Data Structures & Algorithms
+CERTIFICATIONS & INTENSIVE TRAINING
+ Machine Learning for Data Analysis Track — National Telecommunication Institute (NTI), Creativa Benha (Nov 2026)
+ Data Analysis Specialist Track (Graduate) — Digital Egypt Pioneers Initiative (DEPI) (Sept 2026)
+ Data Analysis using AI Crash Course (Score: 95%) — Orange Digital Center (ODC) & Instant Software Solutions (Aug 2026)
+ Data Analytics Summer Training (120 Hours, Score: 84.5%) — NTI Egypt & ITIDA (July 2025)
+ Tawar w Ghayar Data Analysis & Power BI Scholarship — Microsoft Egypt & MCIT (Oct 2025)
+ DataCamp Track Certifications — Data Manipulation with Pandas, Intermediate Python, Writing Efficient Python Code
+(2025–2026)
+LANGUAGES
+Arabic: Native | English: Proficient (Upper-Intermediate / B2–C1)
