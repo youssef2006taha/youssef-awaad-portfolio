@@ -46,10 +46,10 @@ export default function Footer() {
 
           <div className="flex flex-col">
             <span className="text-xl font-extrabold tracking-wider text-text-main uppercase group-hover:text-primary transition-colors duration-300">
-              Youssef <span className="text-primary/80">Taha</span>
+              Youssef <span className="text-primary/80">Awaad</span>
             </span>
             <span className="text-xs text-text-muted font-medium tracking-widest uppercase">
-              Full Stack Developer
+              Data Analyst
             </span>
           </div>
         </div>
