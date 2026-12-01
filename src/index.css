@@ -11,9 +11,9 @@
   --text-font: "Alexandria", sans-serif;
 
 /* Light theme */
-  --primary: #C9A227;
-  --primary-hover: #B38D1E;
-  --primary-active: #967619;
+  --primary: #C9A228;
+  --primary-hover: #B38D1F;
+  --primary-active: #96761A;
   --primary-light: #FFF8E7;
   --primary-inverse: #FFFFFF;
 
@@ -27,7 +27,7 @@
   --text-light: #99918A;
   --text-inverse: #FFFFFF;
 
-  --bg-ball-1: #DEC16B;
+  --bg-ball-1: #DEC16C;
   --bg-ball-2: #D0B36C;
   --bg-ball-3: #E5CC83;
 
@@ -38,10 +38,10 @@
 
 .dark {
   /* Dark theme */
-  --primary: #D4AF37;
-  --primary-hover: #E5C65A;
-  --primary-active: #B8962E;
-  --primary-light: #332B16;
+  --primary: #D4AF38;
+  --primary-hover: #E5C659;
+  --primary-active: #B8962D;
+  --primary-light: #332B15;
   --primary-inverse: #000000;
 
   --bg-main: #000000;
@@ -55,7 +55,7 @@
   --text-inverse: #000000;
 
 --bg-ball-1: #D4AF37;
---bg-ball-2: #A67C24;
+--bg-ball-2: #A67C25;
 --bg-ball-3: #E5BD50;
 
 --ball-1: #F0CD65;

@@ -139,7 +139,7 @@ export default function SkillsSection({ skills }) {
 
   return (
     <section ref={containerRef} id="skills" className="scroll-mt-10 bg-bg-secondary/40 backdrop-blur-md py-15">
-      <div className="container mx-auto px-4">
+      <div className="container">
         <SectionHeading title={skills?.title} subtitle={skills?.subtitle} />
 
         <div dir="ltr" className="grid gap-10 xl:grid-cols-2 xl:rotate-z-45 xl:scale-70 mt-10 xl:-mb-65">
@@ -169,7 +169,7 @@ export default function SkillsSection({ skills }) {
                       key={i}
                       className="skill-item flex flex-col justify-center items-center gap-2 p-2 rounded-xl cursor-default will-change-transform transform-gpu"
                     >
-                      <span className="w-10 h-10 lg:w-14 lg:h-14 flex items-center justify-center">
+                      <span className="w-12 h-12 flex items-center justify-center">
                         {skillIcons[skill] || <FaCode className="text-[#818CF8] w-full h-full" />}
                       </span>
                       <span className="text-xs font-medium text-text-muted text-center whitespace-nowrap">
